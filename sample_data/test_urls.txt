@@ -1,0 +1,38 @@
+# Sample Wikipedia URLs for Testing Wiki Quiz App
+
+## Science & Technology
+https://en.wikipedia.org/wiki/Artificial_intelligence
+https://en.wikipedia.org/wiki/Machine_learning
+https://en.wikipedia.org/wiki/Quantum_computing
+https://en.wikipedia.org/wiki/Solar_System
+https://en.wikipedia.org/wiki/DNA
+
+## History
+https://en.wikipedia.org/wiki/World_War_II
+https://en.wikipedia.org/wiki/Ancient_Rome
+https://en.wikipedia.org/wiki/Renaissance
+https://en.wikipedia.org/wiki/Industrial_Revolution
+
+## Geography
+https://en.wikipedia.org/wiki/Mount_Everest
+https://en.wikipedia.org/wiki/Amazon_rainforest
+https://en.wikipedia.org/wiki/Sahara
+
+## Biography
+https://en.wikipedia.org/wiki/Albert_Einstein
+https://en.wikipedia.org/wiki/Leonardo_da_Vinci
+https://en.wikipedia.org/wiki/Marie_Curie
+
+## Culture & Arts
+https://en.wikipedia.org/wiki/Mona_Lisa
+https://en.wikipedia.org/wiki/Shakespeare
+https://en.wikipedia.org/wiki/The_Beatles
+
+## Sports
+https://en.wikipedia.org/wiki/Olympic_Games
+https://en.wikipedia.org/wiki/FIFA_World_Cup
+
+## Animals & Nature
+https://en.wikipedia.org/wiki/African_elephant
+https://en.wikipedia.org/wiki/Great_white_shark
+https://en.wikipedia.org/wiki/Photosynthesis

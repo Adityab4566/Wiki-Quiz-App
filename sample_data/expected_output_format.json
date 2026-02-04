@@ -1,0 +1,110 @@
+{
+  "id": 1,
+  "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+  "title": "Artificial intelligence",
+  "summary": "Artificial intelligence (AI) is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals. Leading AI textbooks define the field as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its chance of successfully achieving its goals.",
+  "key_entities": {
+    "people": [
+      "Alan Turing",
+      "John McCarthy",
+      "Marvin Minsky",
+      "Herbert Simon",
+      "Allen Newell"
+    ],
+    "organizations": [
+      "OpenAI",
+      "Google DeepMind",
+      "IBM",
+      "Microsoft",
+      "MIT"
+    ],
+    "locations": [
+      "Silicon Valley",
+      "United States",
+      "United Kingdom",
+      "China",
+      "Canada"
+    ]
+  },
+  "sections": [
+    "History",
+    "Goals",
+    "Approaches",
+    "Applications",
+    "Philosophy and ethics",
+    "Future",
+    "In fiction"
+  ],
+  "quiz": [
+    {
+      "question": "What does AI stand for in the context of computer science?",
+      "options": [
+        "Artificial Intelligence",
+        "Automated Information",
+        "Advanced Integration",
+        "Algorithmic Implementation"
+      ],
+      "answer": "Artificial Intelligence",
+      "difficulty": "easy",
+      "explanation": "AI is the standard abbreviation for Artificial Intelligence, which refers to intelligence demonstrated by machines as opposed to natural intelligence displayed by humans and animals."
+    },
+    {
+      "question": "Who is often credited with coining the term 'artificial intelligence'?",
+      "options": [
+        "Alan Turing",
+        "John McCarthy",
+        "Marvin Minsky",
+        "Herbert Simon"
+      ],
+      "answer": "John McCarthy",
+      "difficulty": "medium",
+      "explanation": "John McCarthy, an American computer scientist, is credited with coining the term 'artificial intelligence' in 1956 when he organized the Dartmouth Conference, which is considered the founding event of AI as a field."
+    },
+    {
+      "question": "What is the Turing Test designed to evaluate?",
+      "options": [
+        "A machine's ability to process data quickly",
+        "A machine's ability to exhibit intelligent behavior equivalent to a human",
+        "A machine's memory capacity",
+        "A machine's computational power"
+      ],
+      "answer": "A machine's ability to exhibit intelligent behavior equivalent to a human",
+      "difficulty": "medium",
+      "explanation": "The Turing Test, proposed by Alan Turing in 1950, is a test of a machine's ability to exhibit intelligent behavior equivalent to, or indistinguishable from, that of a human."
+    },
+    {
+      "question": "Which of the following is NOT typically considered a main approach to AI?",
+      "options": [
+        "Machine Learning",
+        "Expert Systems",
+        "Neural Networks",
+        "Quantum Mechanics"
+      ],
+      "answer": "Quantum Mechanics",
+      "difficulty": "medium",
+      "explanation": "While quantum computing may enhance AI capabilities, quantum mechanics itself is not considered a main approach to artificial intelligence. The main approaches include machine learning, expert systems, and neural networks."
+    },
+    {
+      "question": "What ethical concern is commonly associated with advanced AI systems?",
+      "options": [
+        "Increased electricity consumption",
+        "Job displacement and economic impact",
+        "Hardware manufacturing costs",
+        "Internet bandwidth usage"
+      ],
+      "answer": "Job displacement and economic impact",
+      "difficulty": "hard",
+      "explanation": "One of the major ethical concerns with AI is its potential to automate jobs and displace human workers, leading to significant economic and social impacts that need to be carefully managed."
+    }
+  ],
+  "related_topics": [
+    "Machine Learning",
+    "Deep Learning",
+    "Neural Networks",
+    "Computer Vision",
+    "Natural Language Processing",
+    "Robotics",
+    "Expert Systems",
+    "Turing Test"
+  ]
+}
